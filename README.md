@@ -55,6 +55,33 @@ Repeat
 
 This pattern is descriptive at the umbrella level. Continufy does not itself grant authority, determine execution eligibility, or execute actions. Those responsibilities remain with the repositories, contracts, and authority boundaries that own them.
 
+## What the Evidence Currently Supports
+
+Continufy is an active research and engineering portfolio with working implementations, reproducible artifacts, and bounded test evidence. A portfolio falsification audit found that several narrow mechanisms survived testing, but it did **not** establish one universally validated or transferable architecture.
+
+### Established in bounded implementations
+
+- **StateGate** performs deterministic validation for the specific GitHub change-state conditions it represents.
+- **SYNAPSE** produces deterministic structural-analysis artifacts within its implemented scope.
+- **MindShift** is separated from execution and authority; its proposed cognitive benefits remain subject to empirical testing.
+- **ContinuityOS** implements selected distinctions between validation, authority, and execution eligibility, but those boundaries have not been proven universal.
+
+Passing tests and reproducible outputs establish behavior within the tested scope. They do not, by themselves, establish semantic correctness in every domain, universal enforcement, or external value.
+
+### Not yet established
+
+- That MindShift measurably improves model or human decision quality.
+- That ContinuityOS prevents bypass across every relevant execution surface.
+- That SYNAPSE classifications remain semantically correct across independently authored systems.
+- That the portfolio's abstractions transfer reliably across domains.
+- That any instrument has demonstrated independent adoption, willingness to pay, or measurable operational benefit at scale.
+
+### Current determination
+
+The defensible conclusion is that **several bounded instruments have survived specific tests; a complete, transferable Continufy architecture has not yet been validated**. Some documentation and source-level checks have also claimed stronger enforcement than runtime evidence currently demonstrates.
+
+The next proof point is external and consequential: show that an instrument changes a real decision, prevents a real failure, or creates measurable value that another party is willing to rely on. Until then, broader claims remain hypotheses, not established results.
+
 ## Purpose
 
 Continufy provides a shared home for projects exploring a broader progression:
